@@ -136,3 +136,11 @@ For a user-facing coaching turn, make the next action obvious: state where they 
 ## Attribution and limits
 
 The source ideas and synthetic examples are summarized independently; do not reproduce the source article, its wording, diagrams, images, or attachments. Treat its performance, cost, growth, or sample-statistic claims as the author’s claims unless separately verified. Do not promise a percentage of work completed, revenue, or business results.
+
+## 来源与交流
+
+本 Skill 的方法源于小志同学（志远）的直播分享，部分流程参考生财有术的实战方案。仓库中的示例为合成内容，不包含会员资料或真实业务数据。本项目是独立整理，不代表生财有术官方出品。
+
+[生财有术](https://scys.com/) 是一个分享创业与业务实战经验的社区。[大航海](https://scys.com/activity/sub/landing) 提供围绕具体任务展开的实战活动，涵盖个人 AI 助理、内容创作和工具应用等方向。
+
+咨询 Skill 或了解如何加入生财有术，添加微信：`eliyx1030`。
