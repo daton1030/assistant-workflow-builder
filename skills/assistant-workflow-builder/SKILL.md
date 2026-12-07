@@ -143,4 +143,4 @@ The source ideas and synthetic examples are summarized independently; do not rep
 
 [生财有术](https://scys.com/) 是一个分享创业与业务实战经验的社区。[大航海](https://scys.com/activity/sub/landing) 提供围绕具体任务展开的实战活动，涵盖个人 AI 助理、内容创作和工具应用等方向。
 
-咨询 Skill 或了解如何加入生财有术，添加微信：`eliyx1030`。
+咨询SKILL或加入生财有术添加微信：eliyx1030
