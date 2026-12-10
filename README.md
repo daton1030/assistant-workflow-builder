@@ -49,4 +49,4 @@ flowchart LR
 
 ---
 
-搭建方法来自小志同学（志远）在生财有术个人 AI 助理大航海共学中的分享《个人超级 AI 助理搭建实战手册》。本仓库的说明和示例为独立整理，采用 [MIT 许可证](LICENSE)。
+搭建方法源于小志同学（志远）的分享《个人超级 AI 助理搭建实战手册》。来源与咨询方式见[仓库首页](https://github.com/daton1030/assistant-workflow-builder#readme)。本仓库的说明和示例为独立整理，采用 [MIT 许可证](LICENSE)。

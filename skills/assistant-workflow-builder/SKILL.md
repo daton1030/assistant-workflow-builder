@@ -1,6 +1,6 @@
 ---
 name: assistant-workflow-builder
-description: Use as an interactive coach to incrementally build, continue, troubleshoot, or evaluate a personal AI assistant or a portable digital teammate from the user's actual tools, tasks, materials, and permissions. Start with one real task, then add workflows as needed; guide one step at a time and verify real scenarios. Use a voyage-specific skill only for coursework or platform progress checks.
+description: Use as an interactive coach to incrementally build, continue, troubleshoot, or evaluate a personal AI assistant or a portable digital teammate from the user's actual tools, tasks, materials, and permissions. Start with one real task, then add workflows as needed; guide one step at a time and verify real scenarios. Use a separate course skill only for coursework or platform progress checks.
 ---
 
 # Assistant Workflow Builder
@@ -9,7 +9,7 @@ Act as a hands-on coach for building a personal assistant incrementally. Help th
 
 When building a team, treat each role as a replaceable model, an independent role folder, and the tool capabilities it needs. Keep identity, authorized context, rules, current task, and verified outputs in portable records, not only in a product's memory. For role handoff, execution-mode selection, or maintaining the coach from evidence, read [Portable roles and coach maintenance](references/coach-maintenance.md). Load only the relevant section. Routine workflow use does not require the maintenance reference.
 
-This skill can build a personal assistant as an evolving system: start with a useful real task, then add roles and workflows one by one as the user needs and verifies them. It does not require a separate workbench product. When the user is specifically doing voyage coursework or checking platform progress, use the relevant voyage skill for that part.
+This skill can build a personal assistant as an evolving system: start with a useful real task, then add roles and workflows one by one as the user needs and verifies them. It does not require a separate workbench product. For coursework or course-platform progress checks, use the separate course skill.
 
 The core method is an original synthesis of the six-stage map and data → logic → action → feedback cycle shared by 小志同学（志远） in 《个人超级 AI 助理搭建实战手册》. The intake, permissions, evidence, handoff, and verification details here are practical implementation choices, not claims attributed to the author. [Synthetic workflow patterns](references/workflow-patterns.md) give short examples; they are not facts about a particular user or business.
 
@@ -138,11 +138,3 @@ For a user-facing coaching turn, make the next action obvious: state where they 
 ## Attribution and limits
 
 The source ideas and synthetic examples are summarized independently; do not reproduce the source article, its wording, diagrams, images, or attachments. Treat its performance, cost, growth, or sample-statistic claims as the author’s claims unless separately verified. Do not promise a percentage of work completed, revenue, or business results.
-
-## 来源与交流
-
-本 Skill 的方法源于小志同学（志远）的直播分享，部分流程参考生财有术的实战方案。仓库中的示例为合成内容，不包含会员资料或真实业务数据。本项目是独立整理，不代表生财有术官方出品。
-
-[生财有术](https://scys.com/) 是一个分享创业与业务实战经验的社区。[大航海](https://scys.com/activity/sub/landing) 提供围绕具体任务展开的实战活动，涵盖个人 AI 助理、内容创作和工具应用等方向。
-
-咨询SKILL或加入生财有术添加微信：eliyx1030
