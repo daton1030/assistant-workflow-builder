@@ -4,7 +4,13 @@
 
 这是一个帮你搭建、验收和改进数字员工的 Skill。从周报、会议待办或资料整理开始：带一份你有权使用的真实材料，教练陪你做一轮，把**岗位职责、判断标准、交付物和下一步**留在你控制的文件夹里。先验收这件事，再决定要不要扩成团队。
 
-[怎么开始](#怎么开始) · [看一个例子](#看一个例子) · [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/tree/review/coach-v2.1-rc1/skills/assistant-workflow-builder)
+[怎么开始](#怎么开始) · [数字员工是什么？](#数字员工像一家小公司) · [看一个例子](#看一个例子) · [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/tree/review/coach-v2.1-rc1/skills/assistant-workflow-builder)
+
+## 数字员工像一家小公司
+
+定时任务管「几点开始」，数字员工管「谁负责、能做到哪一步、怎么交给下一位」。比如秘书接单，复盘助理查证据，负责人看过再提交。结果和下一步写回你自己的文件夹，换个会话也有地方接手。
+
+[看完整对照：岗位职责、权限边界、入离职、工具、成本与验收](skills/assistant-workflow-builder/references/digital-team-in-plain-language.md)
 
 ## 你可以用它做什么
 
