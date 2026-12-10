@@ -4,7 +4,7 @@
 
 这是一个帮你搭建、验收和改进数字员工的 Skill。从周报、会议待办或资料整理开始：带一份你有权使用的真实材料，教练陪你做一轮，把**岗位职责、判断标准、交付物和下一步**留在你控制的文件夹里。先验收这件事，再决定要不要扩成团队。
 
-[怎么开始](#怎么开始) · [数字员工是什么？](#数字员工像一家小公司) · [看一个例子](#看一个例子) · [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/tree/review/coach-v2.1-rc1/skills/assistant-workflow-builder)
+[怎么开始](#怎么开始) · [数字员工是什么？](#数字员工像一家小公司) · [怎么接着做](#换个会话工作怎么接着做) · [看一个例子](#看一个例子) · [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/tree/review/coach-v2.1-rc1/skills/assistant-workflow-builder)
 
 ## 先选一个入口
 
@@ -13,7 +13,9 @@
 
 ## 数字员工像一家小公司
 
-定时任务管「几点开始」，数字员工管「谁负责、能做到哪一步、怎么交给下一位」。比如秘书接单，复盘助理查证据，负责人看过再提交。结果和下一步写回你自己的文件夹，换个会话也有地方接手。
+![岗位分工：秘书接单，复盘助理查证，负责人审定](docs/illustrations/team-roles.svg)
+
+定时任务管「几点开始」，岗位分工管「谁负责、能做到哪一步、谁把关」。
 
 [看完整对照：岗位职责、权限边界、入离职、工具、成本与验收](skills/assistant-workflow-builder/references/digital-team-in-plain-language.md)
 
@@ -27,15 +29,15 @@
 
 ## 一次任务怎么跑
 
-```mermaid
-flowchart LR
-    A["数据：真实材料"] --> B["逻辑：判断和验收标准"]
-    B --> C["行动：交付实际成品"]
-    C --> D["回流：写回证据和纠偏"]
-    D --> E["新会话接手或复测"]
-```
+![四步流程：数据、逻辑、行动、回流，再用记录改进下一轮](docs/illustrations/task-loop.svg)
 
-**数字员工 = 可替换的模型 + 独立岗位文件夹 + 完成工作需要的工具。** 模型和软件可以换，身份、规则、成果和当前任务应从你的文件读回。迁移是否成功，要看新环境能不能接着交付，不只看能不能打开文件。
+用获准资料，按标准做一遍，再把成品、证据和下一步写回。
+
+## 换个会话，工作怎么接着做
+
+![跨会话接手：原会话写回岗位文件，新会话从同一份文件继续](docs/illustrations/session-handoff.svg)
+
+**保住的是岗位，不是聊天窗口。** 模型和软件可以换，职责、规则、成品和当前任务应能从自己的文件读回。换个会话，能做完下一步才算接续通过。
 
 在 [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/blob/30078d4e7d7081ab36ad64a5938e1ee3d1fd13ad/skills/assistant-workflow-builder/references/coach-maintenance.md) 里，工具、权限和费用边界可核对时，教练可以直接执行获准步骤；只能做一部分时，就把需要你接手的动作单列；没有工具时，给你操作步骤和验收办法。跨平台是设计目标，具体读写和任务接续要在你的环境实测。
 
