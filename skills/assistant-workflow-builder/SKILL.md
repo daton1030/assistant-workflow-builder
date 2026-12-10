@@ -11,6 +11,8 @@ This skill can build a personal assistant as an evolving system: start with a us
 
 The core method is an original synthesis of the six-stage map and data → logic → action → feedback cycle shared by 小志同学（志远） in 《个人超级 AI 助理搭建实战手册》. The intake, permissions, evidence, handoff, and verification details here are practical implementation choices, not claims attributed to the author. [Synthetic workflow patterns](references/workflow-patterns.md) give short examples; they are not facts about a particular user or business.
 
+For a plain-language overview of team roles, responsibilities, permissions, and handoffs, see [Digital teammates explained](references/digital-team-in-plain-language.md). Load this optional reference only when the user asks about these concepts or needs help mapping team roles.
+
 ## Choose a mode
 
 - **Build:** turn one concrete task into a repeatable workflow. Start with a real need the user has, or ask only for information that is necessary to define its outcome, inputs, or permission boundary.
