@@ -6,6 +6,11 @@
 
 [怎么开始](#怎么开始) · [数字员工是什么？](#数字员工像一家小公司) · [看一个例子](#看一个例子) · [V2.1 审阅版](https://github.com/daton1030/assistant-workflow-builder/tree/review/coach-v2.1-rc1/skills/assistant-workflow-builder)
 
+## 先选一个入口
+
+- **我只想先试一件事：**[复制就能试的周报](examples/quick-start/weekly-report-copy-paste.md)。不用安装，给好了模拟素材和验收答案。
+- **我已有 AI 助理，想验证换会话能不能接着做：**[下载岗位样板 ZIP](examples/quick-start/role-demo.zip?raw=true) · [先看使用说明](examples/quick-start/role-demo/README.md)。用模拟客户跟进工单试一次，只读起步。
+
 ## 数字员工像一家小公司
 
 定时任务管「几点开始」，数字员工管「谁负责、能做到哪一步、怎么交给下一位」。比如秘书接单，复盘助理查证据，负责人看过再提交。结果和下一步写回你自己的文件夹，换个会话也有地方接手。
@@ -51,6 +56,8 @@ flowchart LR
 **用 Codex：**把 [Skill 目录](skills/assistant-workflow-builder) 整个复制到项目内的 `.agents/skills/`，或用户目录下的 `~/.agents/skills/`。入口和参考文件保持相对位置。具体路径可核对 [Codex Skills 官方说明](https://developers.openai.com/codex/skills)。
 
 **用其他工具：**先确认它支持读取本地 Markdown 和引用文件，再让它从 [SKILL.md](skills/assistant-workflow-builder/SKILL.md) 开始。先做只读或小范围测试，不假设它能自动发现 Skill。
+
+**安装不会自动开启教练。** 工具识别后，在新会话显式调用 Skill；不支持自动发现的工具，可以明确让它读取 `SKILL.md`。教练从一件真事开始，先定验收、做一轮、留记录，跑顺后按需要再加岗位。它不会自动创建团队、开放权限或开启排程。
 
 开场可以直接用这一句：
 
