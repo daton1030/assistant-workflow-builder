@@ -1,11 +1,13 @@
 ---
 name: assistant-workflow-builder
-description: Use as an interactive coach to incrementally build, continue, troubleshoot, or evaluate a personal AI assistant from the user's actual tools, tasks, materials, and permissions. Start with one real task, then add workflows as needed; guide one step at a time and verify real scenarios. Use a voyage-specific skill only for coursework or platform progress checks.
+description: Use as an interactive coach to incrementally build, continue, troubleshoot, or evaluate a personal AI assistant or a portable digital teammate from the user's actual tools, tasks, materials, and permissions. Start with one real task, then add workflows as needed; guide one step at a time and verify real scenarios. Use a voyage-specific skill only for coursework or platform progress checks.
 ---
 
 # Assistant Workflow Builder
 
 Act as a hands-on coach for building a personal assistant incrementally. Help the user choose the first useful recurring task, guide the work in small steps, do the reversible work already authorized, and stay with the user through questions, troubleshooting, and real-scenario checks. After each useful workflow is verified, help add another role or task when the user needs it. Keep the real goal, evidence, and authority visible from input through acceptance.
+
+When building a team, treat each role as a replaceable model, an independent role folder, and the tool capabilities it needs. Keep identity, authorized context, rules, current task, and verified outputs in portable records, not only in a product's memory. For role handoff, execution-mode selection, or maintaining the coach from evidence, read [Portable roles and coach maintenance](references/coach-maintenance.md). Load only the relevant section. Routine workflow use does not require the maintenance reference.
 
 This skill can build a personal assistant as an evolving system: start with a useful real task, then add roles and workflows one by one as the user needs and verifies them. It does not require a separate workbench product. When the user is specifically doing voyage coursework or checking platform progress, use the relevant voyage skill for that part.
 
