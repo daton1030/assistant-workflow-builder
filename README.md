@@ -1,96 +1,60 @@
 # 分身有术
 
-**给自己一支带得走的 AI 团队。**
-
-你让一个 AI 查资料，另一个写稿。资料变了，你得两头传话。换个对话，上周才改过的错，今天又犯了。
-
-**分身有术** 是一款开源 Skill，帮你把反复要做的事交给 AI。一个人做内容、办活动或带项目，都可以从一个助手开始。你定目标，它把分工、进度和修改理由写进一份交接记录。下次换个助手，读过记录就知道从哪儿接手、按什么标准交稿。
-
-[试一次交接](#试一次交接) · [八项能力怎么用](#用在自己的事上) · [按习惯调整](skills/assistant-workflow-builder/references/choices.md) · [安装](#安装)
-
-## 试一次交接
-
-读书会临时换了场地。昨天的通知已经写好，今天换个助手，**能不能只改该改的地方，把还没定的事留给你？**
-
-把下面这段虚构记录复制到任意 AI 对话里就能试。只需要它交一份草稿。
-
-```text
-接着办本期读书会通知。给我一份读者能直接看懂的短稿，
-另附改动依据和还需要我决定的事。只在这里交稿，不发送。
-【原稿】周六 14:00，北楼 201。请带一本想和大家分享的书。
-【A2】主办方确认本期改在南楼 302，其他不变，原稿退回。
-【A3】志愿者建议提前半小时签到，主办方尚未答复。
-【A4】下期定在周日 10:00，北楼 201。
-```
-
-**一份可用的答复**（模拟）
-
-> 周六 14:00，我们在**南楼 302** 见。请带一本想和大家分享的书，来参加本期读书会。
->
-> **给主办方**　按 A2 改了场地，A4 说的是下期。要提前半小时签到吗？A3 还只是建议，暂时没写进通知。草稿未发送。
-
-### 再试一次，这回不贴背景
-
-上面只试了判断。现在打开能读项目文件的新对话，在仓库根目录给出下面一句。没安装技能也可以把[本期任务](examples/quick-start/event/current.md)和[变更记录](examples/quick-start/event/changes.md)这两个模拟文件一起交给它读。
-
-```text
-从 examples/quick-start/event/current.md 接着办本期读书会通知。只读样例，在这里交稿。
-```
-
-看它能否自己找到 A2，保留时间和带书要求，把签到问题留给你。**只要还得你提醒「地点又写错了」，这次交接就没过。**
-
-再问一句「那下期呢？」按 A4，下期是周日 10:00，北楼 201。要是助手只记住了「改去南楼」，下次反而会带错路。更有用的交接是告诉它，**写地点前，先查当期的场地确认单。**
-
-## 用在自己的事上
-
-挑一件你下周还要做的事，把这次的要求和上次改过的稿子一起交给助手。
-
-> 先把这次的稿子写好。再告诉我，上次改过的地方，**哪些能照用，哪些要重新确认？**
-
-继续用读书会的例子，看看这八项能力怎样帮你少操心。
-
-| 能力 | 怎么用 | 怎么知道有用 |
-| --- | --- | --- |
-| ① 目标驱动 | 从「让新读者顺利赴约」倒推通知该写什么 | 读者看完就知道几点到、去哪儿、带什么 |
-| ② 团队协作 | 场务核地点，编辑负责把原稿改到底 | 退稿直接回到编辑手里，不用你来回传话 |
-| ③ 能力建设 | 地址写错了，先查是没拿到改址单，还是看错了场次 | 补上漏读的改址单，或让助手先核场次再改稿 |
-| ④ 三库架构 | 岗位档案记谁能定地点，技能库留核对方法，知识库放确认单 | 换了编辑，核对方法和确认单还能接着用 |
-| ⑤ 经验积累 | 记下旧稿为什么退回、改址只适用于哪一期 | 接手的人知道哪份稿有效，也能解释原因 |
-| ⑥ 跨平台迁移 | 换工具后，授权新助手读记录、更新路线说明 | 回到原工具，助手能按新路线写出到场指引 |
-| ⑦ 持续进化 | 换一场再试，看助手会不会照抄上次的地址 | 确认同址就沿用，没定地点就留待确认 |
-| ⑧ 交付验收 | 比较前后两期实际采用的通知 | 质量相当时，比一比返工次数和你花的时间 |
-
-一页记录就能起步，已有目录可以沿用。只有得到你的授权且能写入时，助手才会保存。否则，它会交给你一份可复制的记录。
-
-**你能带走的是文件里的任务背景、判断依据和进度。** 换了工具，文件能否读写、账号能否登录、权限和自动任务是否可用，都要分别核实。
-
-![原对话写回文件，新对话从文件接手](docs/illustrations/session-handoff.svg)
-
-**什么时候需要多个助手？** 一个助手能核实地点、改好通知，就让它办到底。如果要找场务核实，就让场务把确认单直接交给编辑。分工表列的是建议，收到回执才算有人接手。是否提前签到、是否发送，仍由主办方决定。
-
-- [想少翻记录，试试把三条进展整理成周报](examples/quick-start/weekly-report-copy-paste.md)
-- [想检查客户跟进有没有漏项，试试只读样板](examples/quick-start/role-demo/README.md)
-- [想让几个助手配合，看看怎么分工和接回退稿](skills/assistant-workflow-builder/references/digital-team-in-plain-language.md)
-- [想知道有没有省心，比较返工、本人介入和每件成本](skills/assistant-workflow-builder/references/review.md)
-
-## 哪些由你定
-
-你可以直接交给熟悉的助手，也可以指定一个统一入口。可以只在需要决定时听汇报，也可以按项目保留不同习惯。[十项可选做法](skills/assistant-workflow-builder/references/choices.md)按需取用，不用先填一份配置表。
+**给自己一支带得走的 AI 团队。** 从一个助手开始，把改稿的理由留在文件里。换个助手，也能照着做。
 
 ## 安装
 
-**Codex**　将整个 [`assistant-workflow-builder` 目录](skills/assistant-workflow-builder)复制到当前项目的 `.agents/skills/`，或个人目录的 `~/.agents/skills/`。保留子目录。已有同名技能时，先备份自己的改动。识别后在新对话中输入下面这句。
+把这行发给 Codex，装到当前项目。
 
-```text
-$assistant-workflow-builder 每周我都要把会议记录整理成待办。
-用我提供的记录做一版，列出谁答应了什么，没定的日期留空。
-只交草稿，给我一份下次能接着用的交接记录，先不要写文件。
+```sh
+npx -y skills add daton1030/assistant-workflow-builder -a codex -p -y
 ```
 
-**其他工具**　能读取 Markdown 和相对链接的，可以从 [SKILL.md](skills/assistant-workflow-builder/SKILL.md) 开始，先做一次只读测试。只粘贴了文字时，验证到的是当次回答。是否能自动发现技能、读写文件、跨设备接续或调用其他助手，要在实际环境逐项验证。
+<details>
+<summary>安装条件、备份与其他工具</summary>
 
-安装本身不会创建员工、连接账号、安排定时任务或替你对外发送。请把自己的工作材料留在有权限控制的地方，不要提交到公开仓库。
+需要 [Node.js 22.20+](https://github.com/vercel-labs/skills#quick-start) 和 Git。重装前先备份同名技能。若未识别，在项目里新开对话。
 
----
+其他助手可读 [SKILL.md](skills/assistant-workflow-builder/SKILL.md)。授权后才保存，换工具要重查权限。安装不会自动组队、登录或发送。
 
-方法源流见[技能说明](skills/assistant-workflow-builder/SKILL.md)。示例均为虚构。代码与文档采用 [MIT 许可证](LICENSE)。
+</details>
+
+## 试一次交接
+
+> 用分身有术拟一份读书会通知。周六 14:00，带一本书。本期从北楼 201 改到南楼 302。提前签到还没定。仅作演示，不发送。
+
+![原对话获准后写入文件，新助手读取记录接手](docs/illustrations/session-handoff.svg)
+
+**下期还去南楼吗？** [主办方已确认](examples/quick-start/event/changes.md)，下期回北楼 201。值得留下的规则是「写地点前，先查当期确认单」。
+
+<a id="用在自己的事上"></a>
+
+## 八项能力，办一场读书会
+
+你定目标，AI 建议分工。谁已接手，看回执。
+
+![秘书接单，复盘助理查证，负责人拍板](docs/illustrations/team-roles.svg)
+
+| 能力 | 这期怎么做 |
+| --- | --- |
+| 目标驱动 | 让读者知道去哪、带什么 |
+| [团队协作](skills/assistant-workflow-builder/references/digital-team-in-plain-language.md) | 场务核地点，编辑改稿 |
+| 能力建设 | 漏看改址单，就加一步核对 |
+| [三库架构](skills/assistant-workflow-builder/references/handoff.md) | 分工、方法、原件分开存 |
+
+![查变更、核场次、交新稿、留下修改依据](docs/illustrations/task-loop.svg)
+
+| 能力 | 下期怎么验 |
+| --- | --- |
+| 经验积累 | 能说清上次为何改址 |
+| 跨平台迁移 | 换工具改稿，原助手读回 |
+| 持续进化 | 再换一场，也会先查地点 |
+| [交付验收](skills/assistant-workflow-builder/references/review.md) | 质量相同，少改了几次？ |
+
+<a id="再试一次这回不贴背景"></a>
+
+**换个对话再试。** 只给[原稿](examples/quick-start/event/current.md)和[变更单](examples/quick-start/event/changes.md)。合格的草稿只改地点，保留时间和带书要求，把签到留给你决定。
+
+<a id="哪些由你定"></a>
+
+[十项偏好](skills/assistant-workflow-builder/references/choices.md) · [写周报](examples/quick-start/weekly-report-copy-paste.md) · [跟进客户](examples/quick-start/role-demo/README.md) · [方法来源](skills/assistant-workflow-builder/SKILL.md) · [MIT](LICENSE)
