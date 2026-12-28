@@ -1,0 +1,4 @@
+interface:
+  display_name: "分身有术"
+  short_description: "从一个 AI 助理开始，按需分工，让新对话能接着办手上的事"
+  default_prompt: "用 $assistant-workflow-builder 接手一个反复要做的任务，先交一份能用的结果，再留下下次继续的依据。"

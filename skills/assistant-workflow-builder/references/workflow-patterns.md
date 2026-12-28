@@ -33,21 +33,21 @@ These examples are fictional and illustrate how to apply the workflow method. Th
 - For a new conversation or another person, carry only a short authorized summary: task scope, current step, relevant evidence, open gap, and next action. Leave original records in place. Do not copy a full chat, folder, or data store into the handoff.
 - Resume from the last evidenced step. Recheck any state that could have changed; do not rerun or mark a step complete solely because it appears in an old plan.
 
-## Coaching walkthroughs
+## Two ways to get started
 
 These fictional exchanges show how to keep the user moving without assuming what is installed or authorized.
 
 ### Starting from scratch
 
 - **User:** “I want a weekly summary of the articles I save. I have not built an assistant workflow yet.”
-- **Coach:** “Which app currently holds the articles, and can you share one sample from this week? I will use only the sample you provide.”
+- **Assistant:** “Which app currently holds the articles, and can you share one sample from this week? I will use only the sample you provide.”
 - **After the user answers:** summarize the chosen source and one-sentence goal, then give a short route. Start with defining the required fields or using the supplied sample, depending on what is already clear. Do not start by installing tools or scheduling a job.
 - **Checkpoint:** mark the first sample as a real run only if it actually came from the authorized source; otherwise label it as a dry run. Tell the user what to inspect and ask them to confirm before moving to the next step if their judgment is required.
 
 ### Continuing a workflow that is stuck
 
 - **User:** “My existing weekly assistant often drops source links.”
-- **Coach:** use the existing workflow record and one recent output if available. Ask only for the expected link behavior or missing evidence that changes diagnosis.
+- **Assistant:** use the existing workflow record and one recent output if available. Ask only for the expected link behavior or missing evidence that changes diagnosis.
 - **Trace:** check whether the link was available in input data, was covered by the decision rule, was omitted during output, or was lost during writeback. Start with the earliest step supported by evidence.
 - **Repair:** make the smallest authorized change, reread it, and rerun the original example plus a similar one. Keep the prior progress. If results still fail, show the exact gap and update the next step instead of claiming success.
 
@@ -69,4 +69,4 @@ Do not fill unknown fields by inference. A checkpoint is a map for resuming, not
 
 ## Source note
 
-The general ideas summarized here were inspired by 小志同学（志远）分享的《个人超级 AI 助理搭建实战手册》, especially its staged workflow framing and the data, decision logic, action, and feedback cycle. The examples above are independent synthetic illustrations; they do not reproduce the article’s text, images, diagrams, or attachment. The Feishu link’s public availability has not been established, so this portable skill identifies the author and title without embedding that link.
+The general ideas summarized here were inspired by 小志同学（志远）分享的《个人超级 AI 助理搭建实战手册》, especially its staged workflow framing and the data, decision logic, action, and feedback cycle. The examples above are independent synthetic illustrations; they do not reproduce the article’s text, images, diagrams, or attachment.
